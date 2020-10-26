@@ -11,4 +11,4 @@
 ## References
 [Softwear Saturday Official Demo](https://hadiahmed098.github.io/pokedex/), [Source](https://github.com/hadiahmed098/Poke-App)
 
-[Material UI Example](https://www.youtube.com/watch?v=tKzSnjWPtEw&list=WL&index=1), [Source](https://github.com/AtotheY/material-ui-ux-video/blob/master/src/CoffeCard.jsx)
+[Material UI Example](https://www.youtube.com/watch?v=tKzSnjWPtEw&list=WL&index=1), [Source](https://github.com/AtotheY/material-ui-ux-video)
