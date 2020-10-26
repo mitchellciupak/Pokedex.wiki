@@ -7,6 +7,7 @@
 
 ## Third Party Components Used 
 * [Material-UI](https://github.com/mitchellciupak/Pokedex/wiki/Material-UI)
+* [PokeAPI](https://pokeapi.co/docs/v2)
 
 ## References
 [Softwear Saturday Official Demo](https://hadiahmed098.github.io/pokedex/), [Source](https://github.com/hadiahmed098/Poke-App)
